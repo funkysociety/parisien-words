@@ -1,0 +1,7 @@
+{
+  "name": "parisien-words",
+  "version": "0.1.0",
+  "description": "Swaps the end-of-turn word (\"Baked for 3s\") for Parisian slang about half the time.",
+  "author": { "name": "funkysociety" },
+  "homepage": "https://github.com/funkysociety/parisien-words"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "funkysociety",
+  "owner": { "name": "funkysociety" },
+  "plugins": [{ "name": "parisien-words", "source": "./" }]
+}
